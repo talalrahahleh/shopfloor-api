@@ -1,6 +1,6 @@
 # ShopFloor360 API
 
-A RESTful Web API built with **ASP.NET Core 8** for managing and querying manufacturing floor data — production stations, OEE metrics and incident management. Companion project to the [ShopFloor360 React dashboard](https://talalrahahleh.github.io/shopfloor360/).
+A RESTful Web API built with **ASP.NET Core 10** for managing and querying manufacturing floor data — production stations, OEE metrics and incident management. Companion project to the [ShopFloor360 React dashboard](https://talalrahahleh.github.io/shopfloor360/).
 
 ---
 
@@ -8,7 +8,7 @@ A RESTful Web API built with **ASP.NET Core 8** for managing and querying manufa
 
 | Layer | Technology |
 |---|---|
-| Framework | ASP.NET Core 8 (C#) |
+| Framework | ASP.NET Core 10 (C#) |
 | API Style | REST / JSON |
 | Automation | PowerShell 7 |
 | Documentation | Swagger / OpenAPI |
@@ -46,7 +46,7 @@ A RESTful Web API built with **ASP.NET Core 8** for managing and querying manufa
 ## Getting Started
 
 ### Prerequisites
-- [.NET 8 SDK](https://dotnet.microsoft.com/download)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - PowerShell 7+ (for the automation script)
 
 ### Run the API
@@ -54,7 +54,7 @@ A RESTful Web API built with **ASP.NET Core 8** for managing and querying manufa
 cd ShopFloorAPI
 dotnet run
 ```
-API runs at `http://localhost:5000`. Swagger UI available at `http://localhost:5000/swagger`.
+API runs at `http://localhost:5000`. Swagger UI available at `http://localhost:5000/swagger/index.html`.
 
 ### Run the PowerShell report
 ```powershell
