@@ -1,6 +1,8 @@
 # ShopFloor360 API
 
-A RESTful Web API built with **ASP.NET Core 10** for managing and querying manufacturing floor data — production stations, OEE metrics and incident management. Companion project to the [ShopFloor360 React dashboard](https://talalrahahleh.github.io/shopfloor360/).
+A RESTful Web API built with **ASP.NET Core 10** for querying and updating manufacturing floor data held in an in-memory store (seed data; state resets on restart — no database) — production stations, OEE metrics and incident management.
+
+A standalone REST API covering the same problem domain as the [ShopFloor360 React dashboard](https://talalrahahleh.github.io/shopfloor360/). The two are independent — the dashboard does not currently consume this API.
 
 ---
 

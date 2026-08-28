@@ -31,7 +31,7 @@ public class StationsController : ControllerBase
         return station is null ? NotFound($"Station {id} not found.") : Ok(station);
     }
 
-    // GET api/stations?line=Line 1
+    // GET api/stations/filter?line=Line 1&status=Running
     [HttpGet("filter")]
     public ActionResult<IEnumerable<Station>> GetByLine([FromQuery] string? line, [FromQuery] string? status)
     {
